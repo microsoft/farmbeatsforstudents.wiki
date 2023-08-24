@@ -4,4 +4,4 @@ Download the latest FarmBeats for Students SD card image below.
 
 * For kits purchased **_in or after_ January 2023**, which use Sunlight Sensor v1.3, download this file: Image v1.1.0 (**Coming Soon**)
 
-Note: The file does not need to be unzipped. The file is large and may take a while depending on your internet connection and the speed of your computer.
+**Note**: The file does not need to be unzipped. The file is large and may take a while depending on your internet connection and the speed of your computer.
